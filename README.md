@@ -2,6 +2,8 @@
 
 *Part of the [Vivaminima tools](https://github.com/vivaminima) for Claude Code users.*
 
+**Want more?** [Token Audit Kit](https://vivastory4.gumroad.com/l/token-audit-kit?utm_source=github-readme&utm_campaign=context-file-audit) adds the split guide and a real 13-project case study, $19 one-time. Or get [all 16 Pro tools for $49](https://vivastory4.gumroad.com/l/pro-everything?utm_source=github-readme&utm_campaign=bundle), one payment.
+
 <img src="https://raw.githubusercontent.com/vivaminima/vivaminima/main/img/run/context-file-audit.png" width="760" alt="context-file-audit: real output of the free version on a made-up sample">
 
 **Install in Claude Code:** `/plugin install context-file-audit --marketplace vivaminima/vivaminima`
@@ -45,7 +47,7 @@ python claude_md_audit.py --help
 
 ## The full kit
 
-Measuring is the easy part. Deciding which sections can move without the agent forgetting the rules that stopped past mistakes is the hard part. The Token Audit Kit ($19) adds the split guide, a real 13-project case study (46,816 → 23,066, all 40 sections kept) and a monthly checklist. Get it here: https://vivastory4.gumroad.com/l/token-audit-kit
+Measuring is the easy part. Deciding which sections can move without the agent forgetting the rules that stopped past mistakes is the hard part. The Token Audit Kit ($19) adds the split guide, a real 13-project case study (46,816 → 23,066, all 40 sections kept) and a monthly checklist. Get it here: https://vivastory4.gumroad.com/l/token-audit-kit?utm_source=github-readme&utm_campaign=context-file-audit
 
 **Want every Pro tool?** [Pro - Everything](https://vivastory4.gumroad.com/l/pro-everything?utm_source=github-readme&utm_campaign=bundle) puts all 16 in one bundle for $49, one payment.
 
